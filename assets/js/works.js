@@ -562,7 +562,7 @@ const PORTFOLIO = {
     "平面",
     "视频"
    ],
-   "summary": "使用 AI 工具完成的动画分镜与创意短片，持续探索 AI 在内容创作中的落地。",
+   "summary": "使用 AI 工具完成的动画分镜、创意短片与 AI 特效展示，持续探索 AI 在内容创作中的落地。",
    "groups": [
     {
      "name": "AI 分镜画面",
@@ -614,6 +614,27 @@ const PORTFOLIO = {
        "src": "assets/video/aigc/yinpin-ad.mp4",
        "poster": "assets/img/posters/yinpin-ad.jpg",
        "title": "饮品广告创意视频",
+       "ratio": 0.562
+      },
+      {
+       "kind": "video",
+       "src": "assets/video/aigc/xinjiang-promo.mp4",
+       "poster": "assets/img/posters/xinjiang-promo.jpg",
+       "title": "新疆人文自然 AIGC 宣传片",
+       "ratio": 2.333
+      }
+     ]
+    },
+    {
+     "name": "AI 特效 Demo",
+     "note": "AI 换装特效 / 产品功能展示",
+     "type": "AIGC",
+     "items": [
+      {
+       "kind": "video",
+       "src": "assets/video/aigc/chronome-demo.mp4",
+       "poster": "assets/img/posters/chronome-demo.jpg",
+       "title": "ChronoMe · 六种人生 AI 换装特效 Demo",
        "ratio": 0.562
       }
      ]
