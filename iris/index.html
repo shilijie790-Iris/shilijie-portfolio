@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta name="portfolio-version" content="iris-petite-full-v1"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f7f4ed"><title>Iris Shi · 创作手记</title><style>:root{--red:#912531;--ink:#26241f;--paper:#f6f5f0;--line:#cfcac0;--code:"SFMono-Regular","Menlo",monospace;--serif:"Bodoni 72","Bodoni MT","Times New Roman",serif;--sans:"Helvetica Neue","PingFang SC","Microsoft Yahei",Arial,sans-serif;--card:0 20px 32px -16px #37221943,0 5px 10px -4px #2b201522,0 1px 3px #342a1d20;--ease:cubic-bezier(.2,.85,.25,1)}
+<html lang="zh-CN"><head><meta name="portfolio-version" content="iris-sushi-v2"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f7f4ed"><title>Iris Shi · 创作手记</title><style>:root{--red:#912531;--ink:#26241f;--paper:#f6f5f0;--line:#cfcac0;--code:"SFMono-Regular","Menlo",monospace;--serif:"Bodoni 72","Bodoni MT","Times New Roman",serif;--sans:"Helvetica Neue","PingFang SC","Microsoft Yahei",Arial,sans-serif;--card:0 20px 32px -16px #37221943,0 5px 10px -4px #2b201522,0 1px 3px #342a1d20;--ease:cubic-bezier(.2,.85,.25,1)}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--paper);font-family:var(--sans);color:var(--ink);-webkit-text-size-adjust:none}
 body{background:radial-gradient(ellipse at 58% 40%,#fffefa,#f1f0eb);background-attachment:fixed}html{scrollbar-width:none}::-webkit-scrollbar{display:none}
@@ -1530,7 +1530,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  <button id="flip" type="button" aria-label="翻转身份卡" aria-pressed="false">
  <span class="idFace front">
  <span class="badgeLine"><span><svg class="sun"><use href="#aster"/></svg> CREATIVE ID</span><span>Nº　001</span></span>
- <span class="portrait"><img data-p="iris" alt="Iris Shi 的插画头像"></span>
+ <span class="portrait"><img src="media/iris-photo.jpg" alt="史莉杰的证件照" style="object-fit:contain;background:white"></span>
  <span class="idRight"><b>Iris Shi</b><strong>史莉杰</strong><small>创意设计师<br>AI 影像导演</small></span>
  <span class="idFoot">新疆大学　 /　 广告学　 <b>↻　翻转</b></span>
  </span>
@@ -1598,8 +1598,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </dialog>
 <dialog id="enlarge"><button aria-label="关闭大图">×</button><span id="fullView"></span></dialog>
 <script>
-const pics={"iris": "media/49273b842ae41a3682ef.png", "k1": "media/6a5b9c301493c7bf82a4.jpg", "k2": "media/be5e843404095fda7c7f.jpg", "k3": "media/b52869ff4e034aec6bd2.jpg", "p1": "media/26ba68f229a5da974482.jpg", "p2": "media/787baa6a2616cd3069f0.jpg", "p4": "media/b49dce7c3a949b75755e.jpg", "p7": "media/64d9abede382c5a6afb4.jpg", "travel": "media/7e5fb3aaacc35ea93400.jpg", "m1": "media/90627738906f7cbe2359.jpg", "m2": "media/b12cce6ad790888633b9.jpg", "m3": "media/cf03b0d82368795b149c.jpg", "n1": "media/2979b511a7460de1ac90.jpg", "n2": "media/0cf5b2ce25f0200cdb20.jpg", "n3": "media/987fc8f75ee75f35b4b4.jpg", "lit0": "media/08b27f42336ef2844327.jpg", "lit2": "media/ac6413d23708d208e072.jpg", "b2": "media/c2fbc63d39586b9d9e58.jpg", "vxdf": "media/0d798e3c1f1540ee7e4f.jpg", "vhanzi": "media/1a664855c45fac3350b1.jpg", "vhotel": "media/1d41edf639aa13f95a3c.jpg", "vriver": "media/f38fbe7be1897e6c574e.jpg", "vteeth": "media/89d458ed4903426782f8.jpg", "vstep": "media/4f8d119c5ffd46460457.jpg", "vstudio": "media/6d6ee89c0f44e433f2d4.jpg", "vchrono": "media/0d72a3d12ea8f938775e.jpg", "vniu": "media/cf194148922fe05e57aa.jpg", "vgrotto": "media/b3a4f025a21767879ed8.jpg"};
-const films={"grotto": "media/grotto.mp4", "chrono": "media/chrono.mp4", "niu": "media/niu.mp4", "step": "media/step.mp4", "studio": "media/studio.mp4", "hotel": "media/hotel.mp4", "hanzi": "media/hanzi.mp4", "xdf": "media/xdf.mp4", "river": "media/river.mp4", "teeth": "media/teeth.mp4"};
+const pics={"vsushi":"media/sushi.jpg","iris": "media/49273b842ae41a3682ef.png", "k1": "media/6a5b9c301493c7bf82a4.jpg", "k2": "media/be5e843404095fda7c7f.jpg", "k3": "media/b52869ff4e034aec6bd2.jpg", "p1": "media/26ba68f229a5da974482.jpg", "p2": "media/787baa6a2616cd3069f0.jpg", "p4": "media/b49dce7c3a949b75755e.jpg", "p7": "media/64d9abede382c5a6afb4.jpg", "travel": "media/7e5fb3aaacc35ea93400.jpg", "m1": "media/90627738906f7cbe2359.jpg", "m2": "media/b12cce6ad790888633b9.jpg", "m3": "media/cf03b0d82368795b149c.jpg", "n1": "media/2979b511a7460de1ac90.jpg", "n2": "media/0cf5b2ce25f0200cdb20.jpg", "n3": "media/987fc8f75ee75f35b4b4.jpg", "lit0": "media/08b27f42336ef2844327.jpg", "lit2": "media/ac6413d23708d208e072.jpg", "b2": "media/c2fbc63d39586b9d9e58.jpg", "vxdf": "media/0d798e3c1f1540ee7e4f.jpg", "vhanzi": "media/1a664855c45fac3350b1.jpg", "vhotel": "media/1d41edf639aa13f95a3c.jpg", "vriver": "media/f38fbe7be1897e6c574e.jpg", "vteeth": "media/89d458ed4903426782f8.jpg", "vstep": "media/4f8d119c5ffd46460457.jpg", "vstudio": "media/6d6ee89c0f44e433f2d4.jpg", "vchrono": "media/0d72a3d12ea8f938775e.jpg", "vniu": "media/cf194148922fe05e57aa.jpg", "vgrotto": "media/b3a4f025a21767879ed8.jpg"};
+const films={"sushi":"media/sushi.mp4","grotto": "media/grotto.mp4", "chrono": "media/chrono.mp4", "niu": "media/niu.mp4", "step": "media/step.mp4", "studio": "media/studio.mp4", "hotel": "media/hotel.mp4", "hanzi": "media/hanzi.mp4", "xdf": "media/xdf.mp4", "river": "media/river.mp4", "teeth": "media/teeth.mp4"};
 'use strict';
 const $=id=>document.getElementById(id),all=(sel,el=document)=>Array.from(el.querySelectorAll(sel));
 const clamp=(v,min=0,max=1)=>Math.min(max,Math.max(min,v)),smooth=t=>(t=clamp(t),t*t*(3-2*t)),mix=(a,b,p)=>a+(b-a)*p,two=n=>('0'+n).slice(-2);
@@ -1609,6 +1609,7 @@ const chapters=['首页','关于我','实习经历','作品集','实验室','联
 const credit='烟台星脉跳动 · 剧本由编剧完成。我根据剧本设计资产与分镜，负责画面生成、剪辑和后期成片。';
 const portfolio=[
  {title:'AI 影像导演',en:'AI FILM DIRECTION',colors:['#203e34','#e2edbb'],art:'iris',image:[],video:[
+ ['sushi','低收入诗人苏轼的混饭 vlog','历史人物 Vlog','如果苏轼拿起手机记录生活，他会怎样讲自己的一生？从婚礼、赶考到西湖边的自拍，让一张始终对着镜头的脸，串起不断变换的年岁和际遇。','烟台星脉跳动　/　AI 影像导演','根据编剧提供的剧本设计竖屏分镜。用近距离自拍和画面里的录制标记保留随手拍的感觉，在人物转身、表情变化和场景切换之间安排笑点。'],
  ['river','后悔友期','横屏喜剧','一段江边送别的往事，被带到了今天的调解室。镜头在回忆与争执之间来回切换，让观众从两个人的反应里发现笑点。','烟台星脉跳动　/　AI 影像导演',credit],
  ['hotel','酒店前台那些事儿','竖屏短剧','一张柜台隔开两个人。竖屏里，我把构图留给前台和客人的视线，在一句话结束后多留一点时间，等下一个表情出现。','烟台星脉跳动　/　AI 影像导演',credit],
  ['grotto','当 AI 梦见了敦煌','概念短片','如果 AI 读完敦煌壁画后，第一次做梦会梦见什么？让飞天、九色鹿和反弹琵琶离开墙面，走进星际。','AI 影像　/　概念创作','以一次梦境为线索，保留壁画人物的姿态，把背景和空间关系重新安排在想象中的宇宙。']
@@ -1657,7 +1658,7 @@ const portfolio=[
  ],video:[]}
 ];
 const jobs=[
- ['烟台星脉跳动网络科技有限公司','内容研发策划（AI 影像导演方向）','2026.11.16 — 2027.01.31（预计）','拆解抖音娱乐新号的选题与商单表现，评估赛道和账号定位。根据编剧提供的剧本设计人物、场景和分镜，用 AI 生成镜头，完成剪辑与后期。','《后悔友期》 · 《酒店前台那些事儿》','AI 影像导演',0,1,0],
+ ['烟台星脉跳动网络科技有限公司','内容研发策划（AI 影像导演方向）','2026.11.16 — 2027.01.31（预计）','拆解抖音娱乐新号的选题与商单表现，评估赛道和账号定位。根据编剧提供的剧本设计人物、场景和分镜，用 AI 生成镜头，完成剪辑与后期。','《低收入诗人苏轼的混饭 vlog》 · 《后悔友期》 · 《酒店前台那些事儿》','AI 影像导演',0,1,0],
  ['广州市斯凯奇商业有限公司','AIGC 平面策划实习生','2026.07 — 2026.09','搭建电商模特图的 AI 制作流程，整理提示词和出图规范。根据服饰细节调整模型与场景，完成 GTM 系列广告视频的独立创作。','制作 1,000+ 张模特图，覆盖 200+ 个 SKU','GTM 系列广告',1,1,1],
  ['新东方','小红书品牌官号运营','2025.12 — 2026.03','从内容选题到脚本撰写、拍摄素材整理和剪辑，跟进品牌官号的日常内容。用复盘表记录曝光、互动与粉丝变化。','实习期间账号涨粉 7,000+，单篇曝光 3 万+','品牌短视频',4,1,0],
  ['51Talk','动画视频剪辑','2025.06 — 2025.08','围绕国际中文课程的知识点设计动画剧情和分镜，安排角色、字幕和动效节奏，完成视频剪辑及课程内容组装。','完成 10 个课程动画视频和 20+ 个交互动效','课程动画',2,1,0]
@@ -1736,7 +1737,7 @@ function sketch(i){return '<i aria-hidden="true" class="sk sk'+i+'" style="backg
 function folioIcon(i,o){return '<button class="booklet tome" data-folder="'+i+'"><span class="volume"><span class="issue">Nº 0'+(i-5)+' <span>'+['MOTION','SKETCH','OBJECT'][i-6]+'</span></span>'+sketch(i-2)+'<span class="tTitle"><em>'+['ChronoMe','Storyboards','Materials'][i-6]+'</em><b>'+o.title+'</b></span><span class="look">↗</span></span></button>'}
 const call=(s,el=document)=>el.querySelector(s),entry=$('entry'),spread=$('spread');
 const editions=[
- ['Film direction','一页剧本，两种画幅。','我研究起号快、商单表现好的抖音娱乐新号，拆解选题和笑点，为团队提供赛道与账号定位建议。拿到编剧的剧本后，我把对白和动作拆成分镜，用 AI 生成镜头，完成剪辑与后期。','横屏喜剧','《后悔友期》','竖屏短剧','《酒店前台那些事儿》'],
+ ['Film direction','让历史人物拿起自拍杆。','我研究起号快、商单表现好的抖音娱乐新号，拆解选题和笑点，为团队提供赛道与账号定位建议。拿到编剧的剧本后，我把对白和动作拆成分镜，用 AI 生成镜头，完成剪辑与后期。','人物 Vlog','《低收入诗人苏轼的混饭 vlog》','横屏喜剧','《后悔友期》'],
  ['Art direction','让衣服成为画面的主角。','做电商模特图时，我先看服装的剪裁和细节，再调整模特、动作和场景。我把反复验证过的提示词和出图规范整理成制作流程，也独立完成了 GTM 系列广告视频。','1,000+','张电商模特图','200+','个商品 SKU'],
  ['Content creation','从一次选题，到一次复盘。','我参与小红书品牌官号的日常运营，从找选题、写脚本，到整理拍摄素材、剪辑短片。发布之后，我把曝光、互动和粉丝变化记进复盘表，再回头看哪些内容值得继续做。','7,000+','实习期间新增粉丝','3 万+','单篇曝光量'],
  ['Motion design','一个汉字，也能演一场戏。','我把国际中文课程的知识点写进小剧情，画成分镜，再安排角色动作、字幕和停顿。剪辑时，我让笔画出现的速度跟上讲解，最后把动画和交互内容组装进 H5 课程。','10','个课程动画视频','20+','个交互动效']
@@ -2179,7 +2180,7 @@ viewer.onclose=()=>{
 };
 $('read').onclick=()=>{
  const p=stack[current];const v=screenEl.querySelector('video');if(v)v.pause();
- modal('<section class="noteSheet"><div class="code">制作手记　 /　 '+portfolio[group].title+'</div><h2>'+p[1]+'</h2><div class="noteGrid"><figure><img alt="'+p[1]+'" src="'+pics[(mode?'v':'')+p[0]]+'"><figcaption>'+p[2]+'</figcaption></figure><div><h3>创作思路</h3><p>'+p[3]+'</p><h3>制作说明</h3><p>'+p[5]+'</p><div class="byline">'+p[4]+'</div>'+(mode&&['river','hotel'].includes(p[0])?'<p class="original"><button data-fullfilm="'+p[0]+'">下载原片 ↓</button></p>':mode?'<p class="original"><a href="'+films[p[0]]+'" target="_blank" rel="noopener">打开原片 ↗</a>　<a href="'+films[p[0]]+'" download="'+p[1]+'.mp4">下载原片 ↓</a></p>':'')+'</div></div></section>');
+ modal('<section class="noteSheet"><div class="code">制作手记　 /　 '+portfolio[group].title+'</div><h2>'+p[1]+'</h2><div class="noteGrid"><figure><img alt="'+p[1]+'" src="'+pics[(mode?'v':'')+p[0]]+'"><figcaption>'+p[2]+'</figcaption></figure><div><h3>创作思路</h3><p>'+p[3]+'</p><h3>制作说明</h3><p>'+p[5]+'</p><div class="byline">'+p[4]+'</div>'+(mode&&p[0]==='sushi'?'<p class="original"><a href="https://github.com/shilijie790-Iris/shilijie-portfolio/releases/download/iris-sushi-v1/sushi-original.mp4" download="低收入诗人苏轼的混饭vlog.mp4">下载原片 ↓</a></p>':mode&&['river','hotel'].includes(p[0])?'<p class="original"><button data-fullfilm="'+p[0]+'">下载原片 ↓</button></p>':mode?'<p class="original"><a href="'+films[p[0]]+'" target="_blank" rel="noopener">打开原片 ↗</a>　<a href="'+films[p[0]]+'" download="'+p[1]+'.mp4">下载原片 ↓</a></p>':'')+'</div></div></section>');
 };
 light.onclick=()=>light.close();
 $('slides').addEventListener('pointerdown',e=>{
